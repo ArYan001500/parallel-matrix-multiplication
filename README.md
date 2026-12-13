@@ -1,5 +1,7 @@
 # Matrix multiplication with OpenMP and MPI
 
+This project was part of the **Parallel Processing** course taught by **Prof. Massoud Reza Hashemi** at **Isfahan University of Technology (IUT)**. All reported benchmarks ran on the university's computing cluster.
+
 On the 8 × 8 input, the sequential loop took a median of **0.316 µs**. With 1,024 rows, the lowest median time came from four OpenMP threads and 2 × 2 output tiles. It took **0.26059 s**, compared with **1.35747 s** for the sequential loop.
 
 ![Median time and range for the sequential, element and tile implementations](data/university-performance.png)
