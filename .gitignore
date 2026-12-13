@@ -1,0 +1,10 @@
+build/
+runs/
+__pycache__/
+*.pyc
+*.i32
+*.log
+*.exe
+*.o
+.env
+hosts*.txt
